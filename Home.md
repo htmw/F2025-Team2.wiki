@@ -47,9 +47,9 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
-- **1a) Watch Sprint 0 Presentation Video:** [YouTube Link](#)
+- **(a) Watch Sprint 0 Presentation Video:** [YouTube Link](#)
 - **Download Sprint 0 Presentation Video:** [GitHub Link](#)
-- **1b) Sprint 0 Presentation Slide as PowerPoint:** [PPT on GitHub](#)
+- **(b) Sprint 0 Presentation Slide as PowerPoint:** [PPT on GitHub](#)
 - **Sprint 0 Presentation Slide as PDF:** [PDF on GitHub](#)
 
 ---
