@@ -62,23 +62,29 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Languages & Tools
 
+## Tech Stack 
+
+| Block-chain- Sepolia ETH Faucets       | RemixIDE       | Metamask       | Sepolia Network   |
+|----------------------------------------|----------------|----------------|-------------------|
+
+
+
 <table>
   <tr>
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" width="50"/><br><strong>Solidity</strong>
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/><br><strong>JavaScript</strong>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hardhat/hardhat-original.svg" width="50"/><br><strong>Hardhat</strong>
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/><br><strong>ReactJS</strong>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50"/><br><strong>VS Code</strong>
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50"/><br><strong>Node.js</strong>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50"/><br><strong>GitHub</strong>
     </td>
   </tr>
 </table>
-
 ---
 
 ## CS691 Deliverables
