@@ -12,11 +12,13 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 <table>
   <tr>
     <td align="center">
+      <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Ashwanth.jpg" width="150"/><br>
       <strong>Ashwanth Maram</strong><br>
       <em>Full Stack Developer</em><br>
       <a href="mailto:am381510n@pace.edu">am38510n@pace.edu</a>
     </td>
     <td align="center">
+      <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Ashwitha.jpg" width="150"/><br>
       <strong>Ashwitha Maram</strong><br>
       <em>Developer/Tester</em><br>
       <a href="mailto:am47139n@pace.edu">am47139n@pace.edu</a>
@@ -33,8 +35,9 @@ Combining **DeFi principles** with **participatory governance**, our platform en
       <em>Blockchain Developer</em>
     </td>
     <td align="center">
+      <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Raj.jpg" width="150"/><br>
       <strong>Raj Mandaliya</strong><br>
-      <em>DevOps & Deployment</em>
+      <em>Block Chain Developer</em>
     </td>
     <td align="center">
       <strong>Naveen Pesalabanda</strong><br>
@@ -50,11 +53,10 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 | Component     | Description |
 |---------------|-------------|
 | **Smart Contracts** | Developed in Solidity for campaign creation, funding, voting, and refunds. |
-| **Frontend**        | Built using ReactJS + Tailwind CSS for modern responsive design. |
-| **Backend**         | Node.js + Express for server-side logic and blockchain interaction. |
-| **Database**        | MongoDB to store off-chain metadata (campaigns, users, transactions). |
-| **Deployment**      | AWS-hosted with CI/CD pipelines for automatic deployment. |
-| **Governance**      | Contributors vote on spending through the smart contract logic (on-chain governance). |
+| **Blockchain**      | Ethereum + Solidity |
+| **Development**     | Remix IDE, Hardhat  |
+| **Network   **      | Meta Mask, Sepolia Test Network, Sepolia ETH Faucets|
+| **Deployment**      | Hardhat |
 
 ---
 
