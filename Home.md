@@ -1,53 +1,60 @@
-# Crowd Funding - Pace University Capstone Project 
+# 🪙 Crowd Funding — Pace University Capstone Project
 
-# Project Description
-Crowd Funding is a **Decentralized Crowdfunding Platform** built on the Ethereum blockchain using Solidity smart contracts. It enables campaign creators to initiate fundraising efforts with a target and deadline. Contributors can fund campaigns and vote on spending requests. If the goal is unmet, contributors receive refunds.
-
-This project merges **DeFi principles** with **participatory governance**, ensuring transparency, security, and democratic control of funds.
+**A decentralized crowdfunding platform built on Ethereum blockchain.**  
+Combining **DeFi principles** with **participatory governance**, our platform ensures transparency, contributor protection, and community-driven spending decisions.
 
 ---
 
-# Team Members
+## 👨‍💻 Team Members
 
-<table align="center">
+<table>
   <tr>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Nyi Nyi Lwin</strong><br><a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a><br>Full-stack Developer
+      <strong>Nyi Nyi Lwin</strong><br>
+      <em>Full-stack Developer</em><br>
+      <a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a>
     </td>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Ashwanth Maram</strong><br>Frontend Developer
+      <strong>Ashwanth Maram</strong><br>
+      <em>Frontend Developer</em>
     </td>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Ashwitha Maram</strong><br>QA & Testing
+      <strong>Ashwitha Maram</strong><br>
+      <em>QA & Testing</em>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Yashwanth Vinukonda</strong><br>Blockchain Developer
+      <strong>Yashwanth Vinukonda</strong><br>
+      <em>Blockchain Developer</em>
     </td>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Raj Mandaliya</strong><br>DevOps & Deployment
+      <strong>Raj Mandaliya</strong><br>
+      <em>DevOps & Deployment</em>
     </td>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Naveen Pesalabanda</strong><br>Scrum Master
+      <strong>Naveen Pesalabanda</strong><br>
+      <em>Scrum Master</em>
     </td>
   </tr>
 </table>
 
+---
+
+## 🛠️ Project Design
+
+| Component     | Description |
+|---------------|-------------|
+| **Smart Contracts** | Developed in Solidity for campaign creation, funding, voting, and refunds. |
+| **Frontend**        | Built using ReactJS + Tailwind CSS for modern responsive design. |
+| **Backend**         | Node.js + Express for server-side logic and blockchain interaction. |
+| **Database**        | MongoDB to store off-chain metadata (campaigns, users, transactions). |
+| **Deployment**      | AWS-hosted with CI/CD pipelines for automatic deployment. |
+| **Governance**      | Contributors vote on spending through the smart contract logic (on-chain governance). |
 
 ---
 
-# Project Design
-- **Smart Contracts:** Written in Solidity to manage campaign creation, contributions, voting, and refunds.
-- **Frontend:** Built with ReactJS and Tailwind CSS for responsive UI.
-- **Backend:** Node.js and Express for API integration with Ethereum.
-- **Database:** MongoDB for storing campaign metadata and contributor info.
-- **Deployment:** Hosted on AWS with CI/CD pipelines.
-- **Governance:** Contributors vote on spending requests via smart contract logic.
-
----
-
-# Languages and Tools
+## 🧰 Languages & Tools
 
 <table>
   <tr>
@@ -66,39 +73,26 @@ This project merges **DeFi principles** with **participatory governance**, ensur
   </tr>
 </table>
 
+---
+
+## 📦 CS691 Deliverables
+
+### 📽️ Sprint 0 - Presentations
+
+- ▶️ [Watch Sprint 0 Presentation Video](#)
+- ⬇️ [Download Sprint 0 Presentation Video (GitHub)](#)
+- 📊 [Download Sprint 0 Slide (PPT)](#)
+- 📄 [Download Sprint 0 Slide (PDF)](#)
 
 ---
 
-# CS691 Deliverables
+### 🔁 Sprint 0 - Retrospective
 
-## Presentations (Sprint Reviews)
-
-### Sprint 0
-- **(a) Watch Sprint 0 Presentation Video:** [YouTube Link](#)
-- **Download Sprint 0 Presentation Video:** [GitHub Link](#)
-- **(b) Sprint 0 Presentation Slide as PowerPoint:** [PPT on GitHub](#)
-- **Sprint 0 Presentation Slide as PDF:** [PDF on GitHub](#)
+- ▶️ [Watch Sprint 0 Retrospective Video](#)
+- ⬇️ [Download Retrospective Recording (GitHub)](#)
 
 ---
 
-## Retrospectives
+## 🤝 Team Working Agreement
 
-### Sprint 0 Retrospectives (recording)
-- [YouTube Link](#)
-- [Downloadable GitHub Link](#)
-
----
-
-## Team Working Agreement
-
-- Meet twice weekly via Zoom (Saturday & Sunday, 1 PM EST)  
-- Tasks assigned via WhatsApp Group chat   
-- All work must be submitted 24 hours before the deadline  
-- No last-minute submissions to one person  
-- Team members are responsible for their own reminders    
-
-### Team Working Agreement as Word Document
-- [Word Doc on GitHub](#)
-
-### Team Working Agreement as PDF
-- [PDF on GitHub](#)
+- 📄 [Download PDF](#)
