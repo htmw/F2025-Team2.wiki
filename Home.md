@@ -1,13 +1,13 @@
 # Crowd Funding - Pace University Capstone Project 
 
-# 🧠 Project Description
+# Project Description
 Crowd Funding is a **Decentralized Crowdfunding Platform** built on the Ethereum blockchain using Solidity smart contracts. It enables campaign creators to initiate fundraising efforts with a target and deadline. Contributors can fund campaigns and vote on spending requests. If the goal is unmet, contributors receive refunds.
 
 This project merges **DeFi principles** with **participatory governance**, ensuring transparency, security, and democratic control of funds.
 
 ---
 
-# 👥 Team Members
+# Team Members
 | Name                | Role                      | Photo |
 |---------------------|---------------------------|-------|
 | Nyi Nyi Lwin        | Full-stack Developer      | ![Nyi](link-to-photo) |
@@ -19,7 +19,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# 🧩 Project Design
+# Project Design
 - **Smart Contracts:** Written in Solidity to manage campaign creation, contributions, voting, and refunds.
 - **Frontend:** Built with ReactJS and Tailwind CSS for responsive UI.
 - **Backend:** Node.js and Express for API integration with Ethereum.
@@ -29,7 +29,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# 🛠️ Languages and Tools
+# Languages and Tools
 | Language/Tool | Icon |
 |---------------|------|
 | Solidity      | ![Solidity](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg) |
@@ -42,26 +42,15 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# 📦 CS691 Deliverables
+# CS691 Deliverables
 
-## 🎤 Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
 
-### 🏁 Sprint 0
-- **1a) Watch Deliverable 1 Presentation Video:** [YouTube Link](#)
-- **Download Deliverable 1 Presentation Video:** [GitHub Link](#)
-- **1b) Deliverable 1 Presentation Slide as PowerPoint:** [PPT on GitHub](#)
-- **Deliverable 1 Presentation Slide as PDF:** [PDF on GitHub](#)
-
----
-
-## 📉 Sprint Burndown Charts and Completed Tasks
-
-### ✅ Sprint 0 Completed Tasks
-*(Insert burndown chart image or link here)*  
-- Project setup  
-- Smart contract skeleton  
-- Initial UI wireframes  
-- Wiki documentation  
+### Sprint 0
+- **1a) Watch Sprint 0 Presentation Video:** [YouTube Link](#)
+- **Download Sprint 0 Presentation Video:** [GitHub Link](#)
+- **1b) Sprint 0 Presentation Slide as PowerPoint:** [PPT on GitHub](#)
+- **Sprint 0 Presentation Slide as PDF:** [PDF on GitHub](#)
 
 ---
 
@@ -83,12 +72,11 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ## 🤝 Team Working Agreement
 
-- Meet twice weekly via Zoom (Monday & Thursday, 7 PM EST)  
-- Tasks assigned via GitHub Issues and Trello  
+- Meet twice weekly via Zoom (Saturday & Sunday, 1 PM EST)  
+- Tasks assigned via WhatsApp Group chat   
 - All work must be submitted 24 hours before the deadline  
 - No last-minute submissions to one person  
-- Team members are responsible for their own reminders  
-- Use Slack for daily updates and urgent communication  
+- Team members are responsible for their own reminders    
 
 ### 📄 Team Working Agreement as Word Document
 - [Word Doc on GitHub](#)
