@@ -7,15 +7,11 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# Team Members
-| Name                | Role                      | Photo |
-|---------------------|---------------------------|-------|
-| Nyi Nyi Lwin        | Full-stack Developer      | ![Nyi](link-to-photo) |
-| Ashwanth Maram      | Frontend Developer        | ![Ashwanth](link-to-photo) |
-| Ashwitha Maram      | QA & Testing              | ![Ashwitha](link-to-photo) |
-| Yashwanth Vinukonda | Blockchain Developer      | ![Yashwanth](link-to-photo) |
-| Raj Mandaliya       | DevOps & Deployment       | ![Raj](link-to-photo) |
-| Naveen Pesalabanda  | Scrum Master              | ![Naveen](link-to-photo) |
+# 👥 Team Members
+
+| ![Nyi](link-to-photo) <br> **Nyi Nyi Lwin** <br> Full-stack Developer | ![Ashwanth](link-to-photo) <br> **Ashwanth Maram** <br> Frontend Developer | ![Ashwitha](link-to-photo) <br> **Ashwitha Maram** <br> QA & Testing |
+|---|---|---|
+| ![Yashwanth](link-to-photo) <br> **Yashwanth Vinukonda** <br> Blockchain Developer | ![Raj](link-to-photo) <br> **Raj Mandaliya** <br> DevOps & Deployment | ![Naveen](link-to-photo) <br> **Naveen Pesalabanda** <br> Scrum Master |
 
 ---
 
