@@ -27,7 +27,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 # 🛠️ Languages and Tools
 
-<table align="center">
+<table>
   <tr>
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" width="50"/><br><strong>Solidity</strong>
