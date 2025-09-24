@@ -7,11 +7,33 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# Team Members
+# 👥 Team Members
 
-| ![Nyi](link-to-photo) <br> **Nyi Nyi Lwin** <br> nl55428n@pace.edu <br> Full-stack Developer | ![Ashwanth](link-to-photo) <br> **Ashwanth Maram** <br> Frontend Developer | ![Ashwitha](link-to-photo) <br> **Ashwitha Maram** <br> QA & Testing |
-|---|---|---|
-| ![Yashwanth](link-to-photo) <br> **Yashwanth Vinukonda** <br> Blockchain Developer | ![Raj](link-to-photo) <br> **Raj Mandaliya** <br> DevOps & Deployment | ![Naveen](link-to-photo) <br> **Naveen Pesalabanda** <br> Scrum Master |
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Nyi Nyi Lwin</strong><br>Full-stack Developer
+    </td>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Ashwanth Maram</strong><br>Frontend Developer
+    </td>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Ashwitha Maram</strong><br>QA & Testing
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Yashwanth Vinukonda</strong><br>Blockchain Developer
+    </td>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Raj Mandaliya</strong><br>DevOps & Deployment
+    </td>
+    <td align="center">
+      <img src="link-to-photo" width="80"/><br><strong>Naveen Pesalabanda</strong><br>Scrum Master
+    </td>
+  </tr>
+</table>
+
 
 ---
 
