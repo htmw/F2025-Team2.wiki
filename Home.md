@@ -12,7 +12,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 <table align="center">
   <tr>
     <td align="center">
-      <img src="link-to-photo" width="80"/><br><strong>Nyi Nyi Lwin</strong><br>nl55428n@pace.edu<br>Full-stack Developer
+      <img src="link-to-photo" width="80"/><br><strong>Nyi Nyi Lwin</strong><br><a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a><br>Full-stack Developer
     </td>
     <td align="center">
       <img src="link-to-photo" width="80"/><br><strong>Ashwanth Maram</strong><br>Frontend Developer
