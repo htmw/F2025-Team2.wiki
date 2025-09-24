@@ -13,12 +13,12 @@ Combining **DeFi principles** with **participatory governance**, our platform en
   <tr>
     <td align="center">
       <strong>Ashwanth Maram</strong><br>
-      <em>Full Stack Developer</em>
+      <em>Full Stack Developer</em><br>
       <a href="mailto:am381510n@pace.edu">am38510n@pace.edu</a>
     </td>
     <td align="center">
       <strong>Ashwitha Maram</strong><br>
-      <em>Developer/Tester</em>
+      <em>Developer/Tester</em><br>
       <a href="mailto:am47139n@pace.edu">am47139n@pace.edu</a>
     </td>
     <td align="center">
