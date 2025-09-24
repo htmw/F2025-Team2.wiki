@@ -54,23 +54,15 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-## 🗓️ Sprint Planning
+## Retrospectives
 
-### 🧠 Sprint 1 Planning (recording)
+### Sprint 0 Retrospectives (recording)
 - [YouTube Link](#)
 - [Downloadable GitHub Link](#)
 
 ---
 
-## 🔍 Retrospectives
-
-### 🔁 Sprint 0 Retrospectives (recording)
-- [YouTube Link](#)
-- [Downloadable GitHub Link](#)
-
----
-
-## 🤝 Team Working Agreement
+## Team Working Agreement
 
 - Meet twice weekly via Zoom (Saturday & Sunday, 1 PM EST)  
 - Tasks assigned via WhatsApp Group chat   
@@ -78,8 +70,8 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 - No last-minute submissions to one person  
 - Team members are responsible for their own reminders    
 
-### 📄 Team Working Agreement as Word Document
+### Team Working Agreement as Word Document
 - [Word Doc on GitHub](#)
 
-### 📄 Team Working Agreement as PDF
+### Team Working Agreement as PDF
 - [PDF on GitHub](#)
