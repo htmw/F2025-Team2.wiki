@@ -1,19 +1,16 @@
-# 🪙 Crowd Funding — Pace University Capstone Project
+# Crowd Funding — Pace University Capstone Project
+
+## Project Description
 
 **A decentralized crowdfunding platform built on Ethereum blockchain.**  
 Combining **DeFi principles** with **participatory governance**, our platform ensures transparency, contributor protection, and community-driven spending decisions.
 
 ---
 
-## 👨‍💻 Team Members
+## Team Members
 
 <table>
   <tr>
-    <td align="center">
-      <strong>Nyi Nyi Lwin</strong><br>
-      <em>Full-stack Developer</em><br>
-      <a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a>
-    </td>
     <td align="center">
       <strong>Ashwanth Maram</strong><br>
       <em>Frontend Developer</em>
@@ -21,6 +18,11 @@ Combining **DeFi principles** with **participatory governance**, our platform en
     <td align="center">
       <strong>Ashwitha Maram</strong><br>
       <em>QA & Testing</em>
+    </td>
+    <td align="center">
+      <strong>Nyi Nyi Lwin</strong><br>
+      <em>Full-stack Developer</em><br>
+      <a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a>
     </td>
   </tr>
   <tr>
@@ -41,7 +43,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## 🛠️ Project Design
+## Project Design
 
 | Component     | Description |
 |---------------|-------------|
@@ -54,7 +56,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## 🧰 Languages & Tools
+## Languages & Tools
 
 <table>
   <tr>
@@ -75,24 +77,24 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## 📦 CS691 Deliverables
+## CS691 Deliverables
 
-### 📽️ Sprint 0 - Presentations
+### Sprint 0 - Presentations
 
 - ▶️ [Watch Sprint 0 Presentation Video](#)
-- ⬇️ [Download Sprint 0 Presentation Video (GitHub)](#)
+- ⬇️ [Download Sprint 0 Presentation Video (mpeg)](#)
 - 📊 [Download Sprint 0 Slide (PPT)](#)
 - 📄 [Download Sprint 0 Slide (PDF)](#)
 
 ---
 
-### 🔁 Sprint 0 - Retrospective
+### Sprint 0 - Retrospective
 
 - ▶️ [Watch Sprint 0 Retrospective Video](#)
-- ⬇️ [Download Retrospective Recording (GitHub)](#)
+- ⬇️ [Download Retrospective Recording](#)
 
 ---
 
-## 🤝 Team Working Agreement
+## Team Working Agreement
 
 - 📄 [Download PDF](#)
