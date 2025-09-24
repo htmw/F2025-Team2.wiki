@@ -15,3 +15,10 @@ We aim to combine decentralized finance (DeFi) concepts with participatory gover
 
 ***
 # Project Design
+
+***
+# Languages and Tools
+
+
+***
+# CS691 - Fall 2025 Deliverables
