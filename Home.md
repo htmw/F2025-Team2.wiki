@@ -7,7 +7,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# 👥 Team Members
+# Team Members
 
 <table align="center">
   <tr>
@@ -47,7 +47,7 @@ This project merges **DeFi principles** with **participatory governance**, ensur
 
 ---
 
-# 🛠️ Languages and Tools
+# Languages and Tools
 
 <table>
   <tr>
