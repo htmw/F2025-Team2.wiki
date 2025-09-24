@@ -1,4 +1,4 @@
-# Crowd Funding- Pace University Capstone Project 
+# Crowd Funding - Pace University Capstone Project 
 
 # 🧠 Project Description
 Crowd Funding is a **Decentralized Crowdfunding Platform** built on the Ethereum blockchain using Solidity smart contracts. It enables campaign creators to initiate fundraising efforts with a target and deadline. Contributors can fund campaigns and vote on spending requests. If the goal is unmet, contributors receive refunds.
