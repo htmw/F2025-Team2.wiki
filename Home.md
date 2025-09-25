@@ -44,12 +44,14 @@ Combining **DeFi principles** with **participatory governance**, our platform en
     <td align="center">
       <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Raj.jpg" width="150"/><br>
       <strong>Raj Mandaliya</strong><br>
-      <em>Block Chain Developer</em>
+      <em>Block Chain Developer</em><br>
       <a href="mailto:rm25003n@pace.edu">rm25003n@pace.edu</a>
     </td>
     <td align="center">
+      <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Naveen.jpg" width="150"/><br>
       <strong>Naveen Pesalabanda</strong><br>
-      <em>Scrum Master</em>
+      <em>Scrum Master</em><br>
+      <a href="mailto:np21371n@pace.edu">np21371n@pace.edu</a>
     </td>
   </tr>
 </table>
