@@ -37,7 +37,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
   <tr>
     <td align="center">
       <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/yashwanth.jpg" width="150"/><br>
-      <strong>Nyi Nyi Lwin</strong><br>
+      <strong>Yashwanth Reddy Vinukonda</strong><br>
       <em>Blockchain Developer</em><br>
       <a href="mailto:yv76986n@pace.edu">yv7698n@pace.edu</a>
    </td>
