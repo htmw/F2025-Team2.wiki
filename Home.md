@@ -86,7 +86,6 @@ Combining **DeFi principles** with **participatory governance**, our platform en
     </td>
   </tr>
 </table>
----
 
 ## CS691 Deliverables
 
