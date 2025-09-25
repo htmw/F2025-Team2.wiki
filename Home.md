@@ -3,7 +3,11 @@
 ## Project Description
 
 **A decentralized crowdfunding platform built on Ethereum blockchain.**  
-Combining **DeFi principles** with **participatory governance**, our platform ensures transparency, contributor protection, and community-driven spending decisions.
+Combining **DeFi principles** with **participatory governance**, our platform ensures transparency, contributor protection, and community-driven spending decisions.<br>
+
+⬇️ [Download Project Description as PDF](#) | ⬇️ [Download Project Description as DOCX](#)
+
+<img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Documents/descriptionimg.png" width="800"/><br>
 
 ---
 
