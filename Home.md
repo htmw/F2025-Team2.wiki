@@ -96,7 +96,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
   </tr>
 </table>
 
-## CS691 Deliverables
+## CS691 Fall 2025-Deliverables
 
 ### Sprint 0 - Presentations
 
@@ -116,4 +116,4 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Team Working Agreement
 
-- 📄 [Download PDF](#)
+- 📄 [Download Team working Agreement PDF](https://github.com/htmw/F2025-Team2/blob/main/Documents/Team%20Working%20Agreement.pdf)
