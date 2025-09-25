@@ -26,7 +26,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
     <td align="center">
       <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/NyiNyiLwin.jpg" width="150"/><br>
       <strong>Nyi Nyi Lwin</strong><br>
-      <em>Full-stack Developer</em><br>
+      <em>Full Stack Developer</em><br>
       <a href="mailto:nl55428n@pace.edu">nl55428n@pace.edu</a>
     </td>
   </tr>
