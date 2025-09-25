@@ -1,6 +1,6 @@
 # Crowd Funding — Pace University Capstone Project
 
-## Project Description
+# Project Description
 
 **A decentralized crowdfunding platform built on Ethereum blockchain.**  
 Combining **DeFi principles** with **participatory governance**, our platform ensures transparency, contributor protection, and community-driven spending decisions.<br>
@@ -11,7 +11,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## Team Members
+# Team Members
 
 <table>
   <tr>
@@ -58,7 +58,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## Project Design
+# Project Design
 
 | Component     | Description |
 |---------------|-------------|
@@ -70,7 +70,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-## Languages & Tools
+# Languages & Tools
 
 ## Tech Stack 
 
@@ -96,11 +96,11 @@ Combining **DeFi principles** with **participatory governance**, our platform en
   </tr>
 </table>
 
-## CS691 Fall 2025-Deliverables
+# CS691 Fall 2025-Deliverables
 
 <img src="https://github.com/htmw/F2025-Team2/blob/main/Team%20Nexus%20Sprint%20schedule.jpg" width="700"/>
 
-### Sprint 0 - Presentations
+## Sprint 0 - Presentations
 
 - ▶️ [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=Dugv-3f0KBs)
 - ⬇️ [Download Sprint 0 Presentation Video (mpeg)](https://youtu.be/-FnJGVDjsI4)
@@ -109,7 +109,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-### Sprint 0 - Retrospective
+## Sprint 0 - Retrospective
 
 - ▶️ [Watch Sprint 0 Retrospective Video](https://youtu.be/-FnJGVDjsI4)
 - ⬇️ [Download Retrospective Recording](https://youtu.be/-FnJGVDjsI4)
