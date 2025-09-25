@@ -98,6 +98,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## CS691 Fall 2025-Deliverables
 
+<img src="https://github.com/htmw/F2025-Team2/blob/main/Team%20Nexus%20Sprint%20schedule.jpg" width="700"/>
+
 ### Sprint 0 - Presentations
 
 - ▶️ [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=Dugv-3f0KBs)
