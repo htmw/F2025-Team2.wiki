@@ -103,7 +103,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - ▶️ [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=Dugv-3f0KBs)
 - ⬇️ [Download Sprint 0 Presentation Video (mpeg)](https://youtu.be/-FnJGVDjsI4)
 - 📊 [Download Sprint 0 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_0.pptx)
-- 📄 [Download Sprint 0 Slide (PDF)](#)
+- 📄 [Download Sprint 0 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_0.pdf)
 
 ---
 
