@@ -56,7 +56,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 | **Smart Contracts** | Developed in Solidity for campaign creation, funding, voting, and refunds. |
 | **Blockchain**      | Ethereum + Solidity |
 | **Development**     | Remix IDE, Hardhat  |
-| **Network   **      | Meta Mask, Sepolia Test Network, Sepolia ETH Faucets|
+| **Network**         | Meta Mask, Sepolia Test Network, Sepolia ETH Faucets|
 | **Deployment**      | Hardhat |
 
 ---
