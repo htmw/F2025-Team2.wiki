@@ -100,8 +100,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ### Sprint 0 - Presentations
 
-- ▶️ [Watch Sprint 0 Presentation Video](#)
-- ⬇️ [Download Sprint 0 Presentation Video (mpeg)](#)
+- ▶️ [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=Dugv-3f0KBs)
+- ⬇️ [Download Sprint 0 Presentation Video (mpeg)](https://youtu.be/-FnJGVDjsI4)
 - 📊 [Download Sprint 0 Slide (PPT)](#)
 - 📄 [Download Sprint 0 Slide (PDF)](#)
 
@@ -109,8 +109,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ### Sprint 0 - Retrospective
 
-- ▶️ [Watch Sprint 0 Retrospective Video](#)
-- ⬇️ [Download Retrospective Recording](#)
+- ▶️ [Watch Sprint 0 Retrospective Video](https://youtu.be/-FnJGVDjsI4)
+- ⬇️ [Download Retrospective Recording](https://youtu.be/-FnJGVDjsI4)
 
 ---
 
