@@ -45,6 +45,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
       <img src="https://raw.githubusercontent.com/htmw/F2025-Team2/main/Team%20Members/Raj.jpg" width="150"/><br>
       <strong>Raj Mandaliya</strong><br>
       <em>Block Chain Developer</em>
+      <a href="mailto:rm25003n@pace.edu">rm25003n@pace.edu</a>
     </td>
     <td align="center">
       <strong>Naveen Pesalabanda</strong><br>
