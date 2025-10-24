@@ -109,11 +109,11 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 1 - Presentations
 
-- ▶️ [Watch Sprint 0 Presentation Video-1](https://youtu.be/PDupbEqrApc)
-- ▶️ [Watch Sprint 0 Presentation Video-2](https://youtu.be/W-SsXe_2Jt4)
-- ⬇️ [Download Sprint 0 Presentation Recording]()
-- 📊 [Download Sprint 0 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
-- 📄 [Download Sprint 0 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
+- ▶️ [Watch Sprint 1 Presentation Video-1](https://youtu.be/PDupbEqrApc)  
+- ▶️ [Watch Sprint 1 Presentation Video-2](https://youtu.be/W-SsXe_2Jt4)
+- ⬇️ [Download Sprint 1 Presentation Recordings]()
+- 📊 [Download Sprint 1 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
+- 📄 [Download Sprint 1 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
 
 
 ---
@@ -126,7 +126,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 1 - Retrospective
 
-- ▶️ [Watch Sprint 0 Retrospective Video]()
+- ▶️ [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vN6CHpf83uQ)
 - ⬇️ [Download Retrospective Recording]()
 
 
