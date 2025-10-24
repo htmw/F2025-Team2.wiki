@@ -113,7 +113,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - ▶️ [Watch Sprint 0 Presentation Video-2](https://youtu.be/W-SsXe_2Jt4)
 - ⬇️ [Download Sprint 0 Presentation Recording]()
 - 📊 [Download Sprint 0 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
-- 📄 [Download Sprint 0 Slide (PDF)]()
+- 📄 [Download Sprint 0 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
 
 
 ---
@@ -136,3 +136,29 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 ## Team Working Agreement
 
 - 📄 [Download Team working Agreement PDF](https://github.com/htmw/F2025-Team2/blob/main/Documents/Team%20Working%20Agreement.pdf)
+
+
+# Additional Project Artifacts
+
+## User Personas
+
+---
+
+- [User Persona 1 Alice Johnson]()
+- [User Persona 2 Bob Smith]()
+- [User Persona 3 Cathy Lee]()
+
+
+## User Stories
+
+---
+
+- [User Stories Excel Format]()
+- [User Stories PDF Format]()
+
+## Sprint 1 Application Test Cases
+
+---
+
+- [Test Cases Excel Format]()
+- [Test Cases PDF Format]()
