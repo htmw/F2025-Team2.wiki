@@ -111,7 +111,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - ▶️ [Watch Sprint 1 Presentation Video-1](https://youtu.be/PDupbEqrApc)  
 - ▶️ [Watch Sprint 1 Presentation Video-2](https://youtu.be/W-SsXe_2Jt4)
-- ⬇️ [Download Sprint 1 Presentation Recordings]()
+- ⬇️ [Download Sprint 1 Presentation Recordings](https://github.com/htmw/F2025-Team2/tree/main/Documents/Sprint1Presentation)
 - 📊 [Download Sprint 1 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
 - 📄 [Download Sprint 1 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
 
