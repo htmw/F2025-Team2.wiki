@@ -127,7 +127,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 ## Sprint 1 - Retrospective
 
 - ▶️ [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vN6CHpf83uQ)
-- ⬇️ [Download Retrospective Recording]()
+- ⬇️ [Download Retrospective Recording](https://github.com/htmw/F2025-Team2/blob/main/Documents/sprint1retrospective.mp4)
 
 
 ---
