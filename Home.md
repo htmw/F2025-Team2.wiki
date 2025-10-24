@@ -151,9 +151,9 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-- [User Persona 1 Alice Johnson]()
-- [User Persona 2 Bob Smith]()
-- [User Persona 3 Cathy Lee]()
+- [User Persona 1 Alice Johnson](https://github.com/htmw/F2025-Team2/blob/main/User%20Personas/The%20Startup%20Founder%20Persona.pdf)
+- [User Persona 2 Bob Smith](https://github.com/htmw/F2025-Team2/blob/main/User%20Personas/The%20Investor%20Persona.pdf)
+- [User Persona 3 Cathy Lee](https://github.com/htmw/F2025-Team2/blob/main/User%20Personas/The%20Community%20Member%20Persona.pdf)
 
 
 ## User Stories
