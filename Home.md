@@ -160,8 +160,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-- [User Stories Excel Format]()
-- [User Stories PDF Format]()
+- [User Stories Excel Format](https://github.com/htmw/F2025-Team2/blob/main/User%20Stories/Product%20Backlog.xlsx)
+- [User Stories PDF Format](https://github.com/htmw/F2025-Team2/blob/main/User%20Stories/Product_Backlog.pdf)
 
 ## Sprint 1 Application Test Cases
 
