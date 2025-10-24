@@ -138,6 +138,13 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - 📄 [Download Team working Agreement PDF](https://github.com/htmw/F2025-Team2/blob/main/Documents/Team%20Working%20Agreement.pdf)
 
 
+## Architecture Diagrams
+
+- [Context Diagram]()
+- [Sequence Diagram]()
+
+---
+
 # Additional Project Artifacts
 
 ## User Personas
