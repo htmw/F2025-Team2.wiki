@@ -115,6 +115,13 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - 📊 [Download Sprint 1 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
 - 📄 [Download Sprint 1 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
 
+## Sprint 2 - Presentations
+
+- ▶️ [Watch Sprint 2 Presentation Video]()  
+- ⬇️ [Download Sprint 2 Presentation Recordings]()
+- 📊 [Download Sprint 2 Slide (PPT)]()
+- 📄 [Download Sprint 2 Slide (PDF)]()
+
 
 ---
 
@@ -128,6 +135,12 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - ▶️ [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=vN6CHpf83uQ)
 - ⬇️ [Download Retrospective Recording](https://github.com/htmw/F2025-Team2/blob/main/Documents/sprint1retrospective.mp4)
+
+
+## Sprint 2 - Retrospective
+
+- ▶️ [Watch Sprint 2 Retrospective Video]()
+- ⬇️ [Download Retrospective Recording]()
 
 
 ---
@@ -169,3 +182,11 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - [Test Cases Excel Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/Testcases(1).xlsx)
 - [Test Cases PDF Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/Testcases.pdf)
+
+
+## Sprint 2 Application Test Cases
+
+---
+
+- [Test Cases Excel Format]()
+- [Test Cases PDF Format]()
