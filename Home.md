@@ -122,6 +122,14 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - 📊 [Download Sprint 2 Slide (PPT)]()
 - 📄 [Download Sprint 2 Slide (PDF)]()
 
+## Sprint 2 Demo
+
+- [Demo Video]()
+- [Download Demo Video]()
+
+## Sprint 2 Source Code
+-  [Source Code]()
+
 
 ---
 
