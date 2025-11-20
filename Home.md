@@ -115,12 +115,17 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - 📊 [Download Sprint 1 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pptx)
 - 📄 [Download Sprint 1 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint_1.pdf)
 
+## Sprint 2 - Planning
+
+- ▶️ [Watch Sprint 2 Planning Video](https://youtu.be/zHdZo2zOvWc)  
+- ⬇️ [Download Sprint 2 Planning Recordings](https://youtu.be/zHdZo2zOvWc)
+
 ## Sprint 2 - Presentations
 
 - ▶️ [Watch Sprint 2 Presentation Video](https://youtu.be/9XIAnBoC3UI)  
 - ⬇️ [Download Sprint 2 Presentation Recordings](https://youtu.be/9XIAnBoC3UI)
-- 📊 [Download Sprint 2 Slide (PPT)]()
-- 📄 [Download Sprint 2 Slide (PDF)]()
+- 📊 [Download Sprint 2 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Sprint-2/Sprint_2.pptx)
+- 📄 [Download Sprint 2 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Sprint-2/Sprint_2.pdf)
 
 ## Sprint 2 Demo
 
@@ -129,7 +134,6 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 2 Source Code
 -  [Source Code]()
-
 
 ---
 
@@ -147,7 +151,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 2 - Retrospective
 
-- ▶️ [Watch Sprint 2 Retrospective Video]()
+- ▶️ [Watch Sprint 2 Retrospective Video](https://youtu.be/C7z8VrfzzAI)
 - ⬇️ [Download Retrospective Recording]()
 
 
