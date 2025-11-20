@@ -117,15 +117,15 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 2 - Presentations
 
-- ▶️ [Watch Sprint 2 Presentation Video]()  
-- ⬇️ [Download Sprint 2 Presentation Recordings]()
+- ▶️ [Watch Sprint 2 Presentation Video](https://youtu.be/9XIAnBoC3UI)  
+- ⬇️ [Download Sprint 2 Presentation Recordings](https://youtu.be/9XIAnBoC3UI)
 - 📊 [Download Sprint 2 Slide (PPT)]()
 - 📄 [Download Sprint 2 Slide (PDF)]()
 
 ## Sprint 2 Demo
 
-- [Demo Video]()
-- [Download Demo Video]()
+- [Demo Video](https://youtu.be/7FVBxr5bhG4)
+- [Download Demo Video](https://youtu.be/7FVBxr5bhG4)
 
 ## Sprint 2 Source Code
 -  [Source Code]()
