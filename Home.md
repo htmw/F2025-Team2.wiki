@@ -165,8 +165,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Architecture Diagrams
 
-- [Context Diagram](https://github.com/htmw/F2025-Team2/blob/main/Architecture%20Diagrams/Context%20Diagram.pdf)
-- [Sequence Diagram](https://github.com/htmw/F2025-Team2/blob/main/Architecture%20Diagrams/Sequence%20Diagram.pdf)
+- [Context Diagram](https://github.com/htmw/F2025-Team2/blob/main/Architecture%20Diagrams/Context%20Diagram.jpg)
+- [Sequence Diagram](https://github.com/htmw/F2025-Team2/blob/main/Architecture%20Diagrams/Sequence%20diagram.jpg)
 
 ---
 
