@@ -200,5 +200,5 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-- [Test Cases Excel Format]()
-- [Test Cases PDF Format]()
+- [Test Cases Excel Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/TestCases-2.xlsx)
+- [Test Cases PDF Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/TestCases-2.pdf)
