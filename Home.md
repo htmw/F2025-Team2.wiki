@@ -98,8 +98,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 
 ## Application Manuals
-[Download Technical Paper as PDF]()
-[Download Technical Paper as DOCX]()
+[Download Technical Paper as PDF](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Draft%20Technical%20Paper.pdf)
+| [Download Technical Paper as DOCX](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Technical_Paper.docx)
 
 
 # CS691 Fall 2025-Deliverables
