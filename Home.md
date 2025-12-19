@@ -96,11 +96,32 @@ Combining **DeFi principles** with **participatory governance**, our platform en
   </tr>
 </table>
 
+---
 
-## Application Manuals
-[Download Technical Paper as PDF](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Draft%20Technical%20Paper.pdf)
+# Crowd Funding Final Artifacts
+
+## Final MVP Demo
+
+- ▶️ [Watch MVP Demo Video]()  
+- ⬇️ [Download MVP Demo Video]()
+
+## User Manual
+[View User Manual as PDF]()
+| [Download User Manual as DOCX]()
+
+## Deployment Manual
+[View Deployment Manual as PDF]()
+| [Download Deployment Manual as DOCX]()
+
+## API Documentation
+[View API Documentation as PDF]()
+| [Download API Documentation as DOCX]()
+
+## Crowd Funding Technical Paper
+[View Technical Paper as PDF](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Draft%20Technical%20Paper.pdf)
 | [Download Technical Paper as DOCX](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Technical_Paper.docx)
 
+---
 
 # CS691 Fall 2025-Deliverables
 
