@@ -140,7 +140,29 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 ## Sprint 2 Source Code
 -  [Source Code]()
 
+
+## Sprint 3 - Planning
+
+- ▶️ [Watch Sprint 3 Planning Video]()  
+- ⬇️ [Download Sprint 3 Planning Recordings]()
+
+## Sprint 3 - Presentations
+
+- ▶️ [Watch Sprint 3 Presentation Video]()  
+- ⬇️ [Download Sprint 3 Presentation Recordings]()
+- 📊 [Download Sprint 3 Slide (PPT)]()
+- 📄 [Download Sprint 3 Slide (PDF)]()
+
+## Sprint 3 Demo
+
+- [Demo Video]()
+- [Download Demo Video]()
+
+## Sprint 3 Source Code
+-  [Source Code]()
+
 ---
+
 
 ## Sprint 0 - Retrospective
 
@@ -158,6 +180,12 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - ▶️ [Watch Sprint 2 Retrospective Video](https://youtu.be/C7z8VrfzzAI)
 - ⬇️ [Download Retrospective Recording](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint2Videos/Sprint%202%20Retrospective.mp4)
+
+
+## Sprint 3 - Retrospective
+
+- ▶️ [Watch Sprint 2 Retrospective Video]()
+- ⬇️ [Download Retrospective Recording]()
 
 
 ---
@@ -207,3 +235,11 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - [Test Cases Excel Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/TestCases-2.xlsx)
 - [Test Cases PDF Format](https://github.com/htmw/F2025-Team2/blob/main/Application%20Testcases/TestCases-2.pdf)
+
+
+## Sprint 3 Application Test Cases
+
+---
+
+- [Test Cases Excel Format]()
+- [Test Cases PDF Format]()
