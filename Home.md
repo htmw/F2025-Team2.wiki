@@ -102,8 +102,6 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Final MVP Demo
 
-- ▶️ [Watch MVP Demo Video]()  
-- ⬇️ [Download MVP Demo Video]()
 
 ## User Manual
 [View User Manual as PDF]()
@@ -171,8 +169,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 - ▶️ [Watch Sprint 3 Presentation Video]()  
 - ⬇️ [Download Sprint 3 Presentation Recordings]()
-- 📊 [Download Sprint 3 Slide (PPT)]()
-- 📄 [Download Sprint 3 Slide (PDF)]()
+- 📊 [Download Sprint 3 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203/Sprint%203.pptx)
+- 📄 [Download Sprint 3 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203/Sprint%203.pdf)
 
 ## Sprint 3 Demo
 
@@ -262,5 +260,5 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ---
 
-- [Test Cases Excel Format]()
-- [Test Cases PDF Format]()
+- [Test Cases Excel Format](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203%20Test%20cases/Sprint_3_Backlog_Testcases.xlsx)
+- [Test Cases PDF Format](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203%20Test%20cases/Sprint_3_Backlog_Testcases.pdf)
