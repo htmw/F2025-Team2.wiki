@@ -103,6 +103,10 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 ## Final MVP Demo
 
 
+
+
+# Application Manuals
+
 ## User Manual
 [View User Manual as PDF]()
 | [Download User Manual as DOCX]()
@@ -112,8 +116,8 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 | [Download Deployment Manual as DOCX]()
 
 ## API Documentation
-[View API Documentation as PDF]()
-| [Download API Documentation as DOCX]()
+[View API Documentation]()
+
 
 ## Crowd Funding Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/F2025-Team2/blob/main/Application%20Manuals/Draft%20Technical%20Paper.pdf)
