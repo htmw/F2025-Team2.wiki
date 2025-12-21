@@ -116,7 +116,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 
 ## Crowd Funding Technical Paper
-[View Technical Paper](https://github.com/htmw/F2025-Team2/blob/main/Manuals/Technical_Paper.docx)
+[View Technical Paper](https://github.com/htmw/F2025-Team2/blob/main/Manuals/Technical_Paper.docx) | [Download Technical Paper as DOCX](https://github.com/htmw/F2025-Team2/blob/main/Manuals/Technical_Paper.docx)
 
 ---
 
