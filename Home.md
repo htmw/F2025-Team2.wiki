@@ -156,7 +156,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - [Download Demo Video](https://github.com/htmw/F2025-Team2/blob/main/Documents/Sprint2Videos/Sprint%202%20Project%20Demo.mp4)
 
 ## Sprint 2 Source Code
--  [Source Code](https://github.com/htmw/F2025-Team2/tree/main/code)
+-  [Source Code](https://github.com/htmw/F2025-Team2/blob/main/code)
 
 
 ## Sprint 3 - Planning
@@ -177,7 +177,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 - [Download Demo Video](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203/Sprint%203%20MVP%20demo.mp4)
 
 ## Sprint 3 Source Code
--  [Source Code](https://github.com/htmw/F2025-Team2/tree/main/code)
+-  [Source Code](https://github.com/htmw/F2025-Team2/blob/main/code)
 
 ---
 
