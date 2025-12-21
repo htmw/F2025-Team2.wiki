@@ -166,19 +166,19 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 3 - Planning
 
-- ▶️ [Watch Sprint 3 Planning Video]()  
+- ▶️ [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=NLlFVOrD790)  
 - ⬇️ [Download Sprint 3 Planning Recordings]()
 
 ## Sprint 3 - Presentations
 
-- ▶️ [Watch Sprint 3 Presentation Video]()  
+- ▶️ [Watch Sprint 3 Presentation Video](https://www.youtube.com/watch?v=eG8QDJasETs)  
 - ⬇️ [Download Sprint 3 Presentation Recordings]()
 - 📊 [Download Sprint 3 Slide (PPT)](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203/Sprint%203.pptx)
 - 📄 [Download Sprint 3 Slide (PDF)](https://github.com/htmw/F2025-Team2/blob/main/Sprint%203/Sprint%203.pdf)
 
 ## Sprint 3 Demo
 
-- [Demo Video]()
+- [Demo Video](https://www.youtube.com/watch?v=FyF486wArJI)
 - [Download Demo Video]()
 
 ## Sprint 3 Source Code
@@ -207,7 +207,7 @@ Combining **DeFi principles** with **participatory governance**, our platform en
 
 ## Sprint 3 - Retrospective
 
-- ▶️ [Watch Sprint 2 Retrospective Video]()
+- ▶️ [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=Qz3zyKUrh4k)
 - ⬇️ [Download Retrospective Recording]()
 
 
